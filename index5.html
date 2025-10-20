@@ -1,0 +1,110 @@
+import React from "react";
+
+export default function AppDetailsPage() {
+  return (
+    <div className="min-h-screen bg-gray-50">
+      {/* Header */}
+      <header className="flex justify-between items-center p-4 shadow bg-white">
+        <div className="text-xl font-bold text-indigo-600">HIRNO.IO</div>
+        <nav className="space-x-6 text-gray-700">
+          <a href="/" className="hover:text-indigo-600">Home</a>
+          <a href="/apps" className="hover:text-indigo-600">Apps</a>
+          <a href="/installation" className="hover:text-indigo-600">Installation</a>
+        </nav>
+        <button className="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700">
+          Contribute
+        </button>
+      </header>
+
+      {/* Main Content */}
+      <main className="max-w-5xl mx-auto p-8">
+        {/* App Header */}
+        <div className="bg-white p-6 rounded-2xl shadow-md flex flex-col md:flex-row justify-between items-center">
+          <div>
+            <h1 className="text-3xl font-bold text-gray-900">
+              SmPlan: ToDo List With Reminder
+            </h1>
+            <p className="text-gray-600 mt-2">
+              Developed by <span className="text-indigo-600">productive.io</span>
+            </p>
+            <div className="flex flex-wrap gap-6 mt-4 text-gray-700">
+              <p>🧭 <b>8M</b> Downloads</p>
+              <p>⭐ <b>4.9</b> Average Rating</p>
+              <p>👥 <b>54K</b> Reviews</p>
+            </div>
+            <button className="mt-5 bg-green-600 text-white px-5 py-2 rounded-lg hover:bg-green-700">
+              Install Now (29.1 MB)
+            </button>
+          </div>
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/4213/4213995.png"
+            alt="App Icon"
+            className="w-40 h-40 mt-6 md:mt-0"
+          />
+        </div>
+
+        {/* Ratings Section */}
+        <section className="bg-white p-6 mt-8 rounded-2xl shadow-md">
+          <h2 className="text-2xl font-semibold mb-4">Ratings</h2>
+          <div className="space-y-3">
+            {[
+              { stars: "5 star", width: "w-[95%]" },
+              { stars: "4 star", width: "w-[70%]" },
+              { stars: "3 star", width: "w-[40%]" },
+              { stars: "2 star", width: "w-[20%]" },
+              { stars: "1 star", width: "w-[10%]" },
+            ].map((item, i) => (
+              <div key={i} className="flex items-center space-x-3">
+                <span className="w-16 text-sm text-gray-600">{item.stars}</span>
+                <div className="flex-1 bg-gray-200 rounded-full h-3">
+                  <div className={`bg-indigo-600 h-3 rounded-full ${item.width}`}></div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Description Section */}
+        <section className="bg-white p-6 mt-8 rounded-2xl shadow-md">
+          <h2 className="text-2xl font-semibold mb-4">Description</h2>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            This focus app takes the proven Pomodoro technique and makes it even more practical for
+            modern lifestyles. Instead of just setting a timer, it builds a complete environment for
+            deep work, minimizing distractions and releasing concentration. Users can create custom
+            work and break intervals. Tasks show time remaining and automatically adjust your
+            workflow accordingly.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            A unique feature of this app is the integration of task lists with timers. You can
+            assign each task to a specific Pomodoro session, making your workflow smoother and more
+            structured. With rich analytics, you can monitor task completion rates and find ways to
+            improve productivity.
+          </p>
+          <p className="text-gray-700 leading-relaxed">
+            For people who struggle with procrastination, the app provides motivational streaks and
+            achievements. Completing multiple Pomodoro sessions unlocks milestones, giving a sense
+            of accomplishment. This gamified approach makes focusing more engaging and keeps you
+            driven. Whether studying, working, or freelancing, this app helps you stay disciplined
+            and productive throughout the day.
+          </p>
+        </section>
+      </main>
+
+      {/* Footer */}
+      <footer className="bg-gray-900 text-white py-6 mt-12">
+        <div className="max-w-5xl mx-auto flex justify-between items-center">
+          <div>
+            <h3 className="font-bold text-lg">HIRNO.IO</h3>
+            <p className="text-gray-400 text-sm">Copyright © 2025 – All rights reserved</p>
+          </div>
+          <div className="flex space-x-4 text-gray-400">
+            <a href="#"><i className="fab fa-facebook-f"></i></a>
+            <a href="#"><i className="fab fa-twitter"></i></a>
+            <a href="#"><i className="fab fa-linkedin-in"></i></a>
+            <a href="#"><i className="fab fa-github"></i></a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}

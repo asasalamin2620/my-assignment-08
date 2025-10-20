@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #ffffff;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #fff;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+header .container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #5b4bff;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.btn {
+  background: #5b4bff;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: #5b4bff;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: auto;
+  color: #555;
+}
+
+.store-buttons {
+  margin: 20px 0;
+}
+
+.store-buttons a {
+  text-decoration: none;
+  background: #eee;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.store-buttons .play {
+  background: #34a853;
+  color: white;
+}
+
+.store-buttons .app {
+  background: #000;
+  color: white;
+}
+
+.phone-image img {
+  width: 300px;
+  margin-top: 30px;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 20px;
+  background: #f8f9ff;
+  flex-wrap: wrap;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-item h2 {
+  color: #5b4bff;
+  font-size: 32px;
+}
+
+.stat-item p {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.stat-item span {
+  font-size: 14px;
+  color: #666;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px 0;
+  background: #fff;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+  color: #777;
+}
